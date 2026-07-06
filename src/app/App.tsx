@@ -158,10 +158,10 @@ export default function App() {
         <View style={[styles.frame, { width: '100%', zoom: mobileScale } as never]}>
           <Header canGoBack={canGoBack} onBack={back} onGo={go} />
           {content}
-          <AssistantButton onPress={() => setChatOpen(true)} />
-          <ChatBotSheet open={chatOpen} onClose={() => setChatOpen(false)} />
         </View>
       </View>
+      <AssistantButton onPress={() => setChatOpen(true)} />
+      <ChatBotSheet open={chatOpen} onClose={() => setChatOpen(false)} />
     </View>
   );
 }

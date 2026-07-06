@@ -1720,11 +1720,11 @@ export const styles = StyleSheet.create({
     paddingVertical: 44,
   },
   chatSheet: {
-    position: "absolute",
+    position: "fixed" as never,
     left: 14,
     right: 14,
-    bottom: 12,
-    zIndex: 20,
+    bottom: 56,
+    zIndex: 80,
     paddingHorizontal: 14,
     paddingTop: 8,
     paddingBottom: 12,
@@ -1735,7 +1735,7 @@ export const styles = StyleSheet.create({
   desktopChatSheet: {
     left: "auto" as never,
     right: 36,
-    bottom: 88,
+    bottom: 98,
     width: 380,
     borderRadius: 20,
   },
@@ -1846,7 +1846,7 @@ export const styles = StyleSheet.create({
     backgroundColor: "#ff3939",
   },
   assistant: {
-    position: "absolute",
+    position: "fixed" as never,
     right: 10,
     bottom: 12,
     width: 34,
