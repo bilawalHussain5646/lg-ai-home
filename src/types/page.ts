@@ -1,0 +1,15 @@
+export type Page =
+  | 'home'
+  | 'rooms'
+  | 'appliances'
+  | 'goals'
+  | 'budget'
+  | 'scene'
+  | 'summary'
+  | 'nextSteps'
+  | 'packages'
+  | 'showroom'
+  | 'contact'
+  | 'blog'
+  | 'profile'
+  | 'menu';
